@@ -1,0 +1,7 @@
+# packages/requirements.txt
+fastapi
+uvicorn
+gunicorn
+gitingest
+python-jose[cryptography]
+requests
